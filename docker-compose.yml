@@ -1,0 +1,9 @@
+services:
+  shop_bot:
+    build: .
+    container_name: shop_bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
